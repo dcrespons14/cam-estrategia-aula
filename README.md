@@ -4,6 +4,8 @@ Cuadernos interactivos del curso de estrategia. Ábrelos en Colab:
 
 | Clase | Cuaderno |
 |---|---|
+| 3.7 - Simulaciones Monte Carlo | [Tirar un dado](https://colab.research.google.com/github/dcrespons14/cam-estrategia-aula/blob/main/dados.ipynb) |
+| 3.7 - Simulaciones Monte Carlo | [¿Parar ahora o esperar una vuelta?](https://colab.research.google.com/github/dcrespons14/cam-estrategia-aula/blob/main/pit_window.ipynb) |
 | 3.8 - Caso práctico simulaciones Monte Carlo | [Carrera de ejemplo](https://colab.research.google.com/github/dcrespons14/cam-estrategia-aula/blob/main/race_example.ipynb) |
 | 3.8 - Caso práctico simulaciones Monte Carlo | [Simulaciones Monte Carlo](https://colab.research.google.com/github/dcrespons14/cam-estrategia-aula/blob/main/monte_carlo_example.ipynb) |
 | 3.9 - Solución al ejercicio de 3.8 | [Solución del ejercicio de Monte Carlo](https://colab.research.google.com/github/dcrespons14/cam-estrategia-aula/blob/main/monte_carlo_example_solution.ipynb) |
@@ -26,7 +28,7 @@ Con Git y Python 3.10 o posterior, clona el código del curso. Git te pedirá un
 git clone https://cam-estrategia-aula.cam-estrategia.workers.dev/cam-estrategia.git
 ```
 
-Las instrucciones de instalación están en `LEEME_ALUMNOS.md`, dentro de la carpeta clonada.
+Las instrucciones de instalación están en `README_ALUMNOS.md`, dentro de la carpeta clonada.
 
 Este repositorio contiene únicamente los cuadernos de entrada. La contraseña y el código
 del curso no están publicados aquí.
